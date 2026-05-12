@@ -1,0 +1,15 @@
+{
+  "name": "oracle-conn",
+  "version": "1.0.0",
+  "description": "Conexion segura a Oracle usando variables de entorno.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node index.js"
+  },
+  "private": true,
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "oracledb": "^6.10.0"
+  }
+}
